@@ -1,6 +1,11 @@
 allowBuilds:
   esbuild: true
   lefthook: true
+minimumReleaseAgeExclude:
+  - eslint-plugin-jsdoc@65.12.2
+  - '@isaacs/nonrecursive-glob-match@1.1.15'
+  - glob@15.0.21
+  - minimatch@11.0.33
 overrides:
-  glob@>=9.0.0 <=14.0.1: ^14.0.2
-  minimatch@<11.0.1: ^11.0.1
+  glob: '>=15.0.21'
+  minimatch: '>=11.0.33'
